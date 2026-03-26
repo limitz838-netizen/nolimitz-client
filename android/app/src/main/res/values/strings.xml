@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NolimitzBots</string>
+    <string name="title_activity_main">NolimitzBots</string>
+    <string name="package_name">com.nolimitzbots.client</string>
+    <string name="custom_url_scheme">com.nolimitzbots.client</string>
+</resources>
